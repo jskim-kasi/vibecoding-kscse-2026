@@ -846,6 +846,7 @@ Phase 2 — Write the docs from real outputs, verify links, and prepare a clean 
 - **3. Match Model & Tool to the Task:** Use frontier cloud models for hard architecture, fast/routed tiers (`Gemini Hydrogen` / `Gemini Neon`) for daily work, and CLI (`claude`, `codex`, `agy`, `opencode`), Desktop Apps, or IDEs.
 - **4. Safeguard, Document & Share:** Commit checkpoints on **Git/GitHub** and document your work in Markdown (`REPORT.md`).
 
-<div class="callout">
-All tutorials, prompts, and slides: ~/projects/vibecoding/ &nbsp;&nbsp;|&nbsp;&nbsp; Contact: Dr. Jongsoo Kim (jskim@kasi.re.kr)
+<div class="callout" style="font-size:17px; line-height:1.45;">
+All tutorials, prompts &amp; slides: <code>git clone https://github.com/jskim-kasi/vibecoding-kscse-2026.git</code><br>
+GitHub: https://github.com/jskim-kasi/vibecoding-kscse-2026 &nbsp;&nbsp;|&nbsp;&nbsp; Contact: Dr. Jongsoo Kim (jskim@kasi.re.kr)
 </div>
