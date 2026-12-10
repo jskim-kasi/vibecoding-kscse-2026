@@ -1,0 +1,19 @@
+# OS & editor files
+.DS_Store
+*.swp
+*~
+~$*
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Compiled binaries
+tutorials/02_gemm_scaling/gemm_bench
+*.o
+*.out
+
+# Disallowed PowerPoint exports
+*.pptx
