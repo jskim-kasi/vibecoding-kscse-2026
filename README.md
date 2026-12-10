@@ -24,7 +24,8 @@ vibecoding/
 │   └── kffxspec_realtime_budget.png   # Authentic kffxspec real-time budget plot
 ├── slides/
 │   ├── figures/                       # 300 DPI custom figures & generate_figures.py
-│   └── slides.md                      # 33-slide Marp Markdown deck source
+│   ├── slides.md                      # 33-slide Marp Markdown deck source
+│   └── vibe_coding_lecture_2026.pdf   # Compiled 33-page PDF presentation (from Marp)
 └── tutorials/
     ├── 01_hello_world/                # Python Hello World environment check
     ├── 02_gemm_scaling/               # Matrix-matrix multiplication scaling (N = 32 to 512)

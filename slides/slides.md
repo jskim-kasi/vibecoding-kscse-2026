@@ -61,7 +61,7 @@ style: |
   }
   .cols-speaker {
     display: grid;
-    grid-template-columns: 68% 30%;
+    grid-template-columns: 76% 22%;
     gap: 2%;
     align-items: center;
     margin-top: 4px;
@@ -221,7 +221,7 @@ style: |
     font-size: 16px;
   }
   .title-portrait img {
-    max-height: 410px;
+    max-height: 270px;
     border: 1px solid #cbd5e1;
   }
   .cols-t7 {
@@ -291,7 +291,7 @@ style: |
 # Speaker Introduction — Dr. Jongsoo Kim
 
 <div class="cols-speaker">
-<div style="font-size: 17.5px; line-height: 1.38;">
+<div style="font-size: 18px; line-height: 1.40;">
 
 - **Affiliation:** Principal Researcher, Korea Astronomy and Space Science Institute (KASI) &nbsp;|&nbsp; `jskim@kasi.re.kr`
 - **Society Leadership:** President, Korean Society for Computational Science and Engineering (KSCSE / 한국계산과학공학회); Vice President, Korean Astronomical Society (KAS / 한국천문학회, 2026–present)
